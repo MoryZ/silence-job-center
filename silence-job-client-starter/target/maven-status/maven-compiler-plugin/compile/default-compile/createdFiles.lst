@@ -1,0 +1,4 @@
+com/old/silence/job/client/starter/SilenceJobClientsRegistrar.class
+com/old/silence/job/client/starter/SilenceJobClientJobCoreAutoConfiguration.class
+com/old/silence/job/client/starter/EnableSilenceJob.class
+com/old/silence/job/client/starter/SilenceJobClientRetryCoreAutoConfiguration.class

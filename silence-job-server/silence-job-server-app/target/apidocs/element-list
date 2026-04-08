@@ -1,0 +1,10 @@
+com.old.silence.job.server.api
+com.old.silence.job.server.api.assembler
+com.old.silence.job.server.api.config
+com.old.silence.job.server.domain.service
+com.old.silence.job.server.dto
+com.old.silence.job.server.enums
+com.old.silence.job.server.handler
+com.old.silence.job.server.util
+com.old.silence.job.server.vo
+org.mapstruct.extensions.spring.converter
