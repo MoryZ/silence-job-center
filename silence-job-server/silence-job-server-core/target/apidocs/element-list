@@ -1,9 +1,0 @@
-com.old.silence.job.server.config
-com.old.silence.job.server.domain.model
-com.old.silence.job.server.domain.service
-com.old.silence.job.server.domain.service.config
-com.old.silence.job.server.domain.service.task
-com.old.silence.job.server.dto
-com.old.silence.job.server.exception
-com.old.silence.job.server.infrastructure.persistence.dao
-com.old.silence.job.server.vo
